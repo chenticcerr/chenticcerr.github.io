@@ -1,0 +1,988 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>剧情电影_高分剧情电影推荐_深度剧情片解析</title>
+<meta name="description" content="剧情电影观影指南，精选高分剧情电影与深度剧情片解析，涵盖剧情电影推荐榜单、影评解读与观影路线，帮助你快速找到值得反复回味的剧情电影。">
+<meta name="keywords" content="剧情电影,高分剧情电影推荐,深度剧情片解析,剧情电影榜单,剧情片影评">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.juqingdianying.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="剧情电影_高分剧情电影推荐_深度剧情片解析">
+<meta property="og:description" content="剧情电影观影指南：榜单、解析、影评与观影路线，一次看懂值得反复回味的剧情电影。">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<style>
+:root{
+  --ink:#16202b;
+  --ink-2:#3b4a5a;
+  --ink-3:#6a7886;
+  --bg:#f4f1fa;
+  --bg-2:#e9e5f6;
+  --surface:#ffffff;
+  --line:#dcd7ec;
+  --brand:#5a3fd6;
+  --brand-2:#8a6ff0;
+  --brand-soft:#ece8fd;
+  --accent:#e0603a;
+  --accent-soft:#fdeae3;
+  --shadow:0 10px 30px rgba(46,32,110,.10);
+  --radius:16px;
+  --serif:"Songti SC","Noto Serif SC",Georgia,serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--sans);
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--brand-2);
+  outline-offset:2px;
+  border-radius:6px;
+}
+::selection{background:var(--brand-soft);color:var(--brand)}
+
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+
+/* ---------- 顶部进度与导航 ---------- */
+.progress{
+  position:fixed;top:0;left:0;height:3px;width:0;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+  z-index:60;transition:width .1s linear;
+}
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,241,250,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-family:var(--serif);
+  font-size:1.35rem;font-weight:700;letter-spacing:.04em;
+  color:var(--brand);display:inline-flex;align-items:center;gap:.5rem;
+  text-decoration:none;flex:none;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:1.75rem;height:1.75rem;border-radius:9px;flex:none;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-family:var(--sans);
+}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--surface);
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;
+  font-size:.95rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand-2);color:var(--brand)}
+.nav-links{
+  display:flex;gap:.15rem;list-style:none;margin:0;padding:0;flex:1;
+  justify-content:flex-end;flex-wrap:wrap;
+}
+.nav-links a{
+  display:inline-block;padding:.4rem .7rem;border-radius:9px;
+  color:var(--ink-2);font-size:.95rem;
+}
+.nav-links a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav-cta{
+  background:var(--brand);color:#fff !important;font-weight:600;
+  box-shadow:0 6px 16px rgba(90,63,214,.28);
+}
+.nav-cta:hover{background:#4a31c2 !important}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;
+  padding:clamp(2.5rem,7vw,5.5rem) 0 clamp(2rem,5vw,3.5rem);
+  overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(50vw 40vw at 8% -10%,rgba(138,111,240,.30),transparent 62%),
+    radial-gradient(42vw 36vw at 96% 6%,rgba(224,96,58,.18),transparent 60%);
+  z-index:-1;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-soft);
+  padding:.32rem .8rem;border-radius:999px;font-weight:600;
+}
+h1{
+  font-family:var(--serif);
+  font-size:clamp(1.9rem,4.4vw,3.1rem);
+  line-height:1.22;margin:.9rem 0 1rem;letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.34em;
+  background:var(--accent-soft);z-index:-1;border-radius:4px;
+}
+.hero p{color:var(--ink-2);font-size:clamp(1rem,1.6vw,1.09rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  padding:.72rem 1.35rem;border-radius:12px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(90,63,214,.30)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(90,63,214,.36);text-decoration:none}
+.btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand);text-decoration:none}
+.hero-figure{
+  position:relative;border-radius:24px;overflow:hidden;
+  box-shadow:var(--shadow);border:6px solid var(--surface);
+  background:var(--bg-2);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;right:1rem;
+  background:rgba(22,32,43,.76);color:#fff;backdrop-filter:blur(6px);
+  border-radius:14px;padding:.7rem .9rem;font-size:.86rem;line-height:1.5;
+}
+.hero-badge strong{color:#ffd9cc}
+
+/* ---------- 通用区块 ---------- */
+section{padding:clamp(2.5rem,6vw,4.5rem) 0}
+.sec-head{max-width:52em;margin-bottom:clamp(1.5rem,3vw,2.25rem)}
+.sec-tag{
+  font-size:.78rem;letter-spacing:.16em;color:var(--accent);font-weight:700;text-transform:uppercase;
+}
+h2{
+  font-family:var(--serif);font-size:clamp(1.5rem,2.9vw,2.15rem);
+  line-height:1.3;margin:.5rem 0 .8rem;
+}
+.sec-head p{color:var(--ink-2);margin:0}
+.alt{background:var(--bg-2)}
+
+/* ---------- 数据条 ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.1rem,2.5vw,1.6rem);box-shadow:var(--shadow);
+}
+.stat{text-align:center;padding:.3rem}
+.stat b{
+  display:block;font-family:var(--serif);font-size:clamp(1.5rem,3vw,2rem);
+  color:var(--brand);line-height:1.2;
+}
+.stat span{font-size:.86rem;color:var(--ink-3)}
+
+/* ---------- 筛选工具条 ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-bottom:1.5rem;
+}
+.search-box{flex:1 1 260px;min-width:220px;position:relative}
+.search-box input{
+  width:100%;padding:.7rem 2.5rem .7rem 2.6rem;border-radius:12px;
+  border:1px solid var(--line);background:var(--surface);font-size:.95rem;font-family:inherit;color:var(--ink);
+}
+.search-box::before{
+  content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  font-size:.95rem;opacity:.65;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.88rem;cursor:pointer;
+  font-family:inherit;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{
+  background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;
+}
+.filter-hint{font-size:.86rem;color:var(--ink-3);margin:.2rem 0 0}
+
+/* ---------- 影片卡片网格 ---------- */
+.grid{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card-media{position:relative;background:var(--bg-2)}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-score{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand);font-weight:700;font-size:.82rem;padding:.16rem .52rem;border-radius:8px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.badge{
+  align-self:flex-start;font-size:.75rem;letter-spacing:.06em;
+  background:var(--accent-soft);color:#a53d21;padding:.14rem .55rem;border-radius:6px;font-weight:600;
+}
+.card-body h3{font-family:var(--serif);font-size:1.1rem;margin:0;line-height:1.4}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card-actions{margin-top:auto;display:flex;align-items:center;gap:.5rem;padding-top:.6rem}
+.act{
+  background:transparent;border:1px solid var(--line);border-radius:10px;
+  padding:.36rem .68rem;font-size:.86rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;display:inline-flex;align-items:center;gap:.32rem;transition:all .18s ease;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft)}
+.act.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:600}
+.act[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--ink-3);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--surface);
+}
+
+/* ---------- 解析条目 ---------- */
+.article-list{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.article{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.35rem;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;
+  display:flex;flex-direction:column;gap:.55rem;
+}
+.article:hover{transform:translateY(-4px);border-color:var(--brand-2);box-shadow:var(--shadow)}
+.article .meta{font-size:.8rem;color:var(--ink-3);letter-spacing:.04em}
+.article h3{font-family:var(--serif);font-size:1.15rem;margin:.1rem 0}
+.article p{margin:0;color:var(--ink-2);font-size:.94rem}
+.article .more{align-self:flex-start;margin-top:.3rem;font-size:.88rem;font-weight:600}
+
+/* ---------- 影评与评论区 ---------- */
+.review{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:1.2rem 1.35rem;margin-bottom:1rem}
+.review p{margin:0 0 .7rem;color:var(--ink-2)}
+.review-open{align-self:flex-start;margin-top:.4rem;font-size:.88rem;font-weight:600;background:none;border:none;padding:0;color:var(--brand);cursor:pointer;font-family:inherit}
+.review-open:hover{text-decoration:underline}
+.reply-thread{margin:.9rem 0 0;padding-left:1.1rem;border-left:2px solid var(--brand-soft);display:grid;gap:.7rem}
+.reply{font-size:.9rem;color:var(--ink-2)}
+.reply strong{color:var(--ink)}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:var(--surface);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  font-size:1rem;font-weight:600;color:var(--ink);padding:1rem 1.15rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;line-height:1;flex:none;transition:transform .2s ease}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.95rem;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* ---------- 订阅 ---------- */
+.subscribe{
+  background:linear-gradient(135deg,#2a1f63,#4a35ad 58%,#7d5fe0);
+  color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.5rem;align-items:center;
+  box-shadow:0 20px 46px rgba(46,32,110,.28);
+}
+.subscribe h2{color:#fff;margin-top:0}
+.subscribe p{color:rgba(255,255,255,.82);margin:0}
+.sub-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.sub-form input{
+  flex:1 1 200px;min-width:180px;padding:.78rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.95rem;
+}
+.sub-form input::placeholder{color:rgba(255,255,255,.6)}
+.sub-form .btn{background:#fff;color:var(--brand)}
+.sub-form .btn:hover{background:#f1ecff}
+.form-msg{font-size:.86rem;color:#ffd9cc;min-height:1.3em;margin:.35rem 0 0;flex-basis:100%}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:#1a1630;color:rgba(255,255,255,.72);padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.5rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.06em}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem}
+.site-footer a{color:rgba(255,255,255,.72);font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-brand p{font-size:.9rem;margin:.6rem 0 0;max-width:30em}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.9rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;
+}
+
+/* ---------- 浮动控件 ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:55;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:var(--surface);color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.4rem);
+  background:#1a1630;color:#fff;padding:.68rem 1.15rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:70;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .article-list{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .subscribe{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav-links{
+    display:none;position:absolute;left:4vw;right:4vw;top:100%;
+    flex-direction:column;background:var(--surface);border:1px solid var(--line);
+    border-radius:14px;padding:.6rem;box-shadow:var(--shadow);margin-top:.4rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .7rem}
+  .nav-cta{text-align:center}
+  .hero{padding-top:1.8rem}
+  .grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr;gap:.6rem}
+  .footer-grid{grid-template-columns:1fr}
+  .sec-head{max-width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"剧情电影",
+      "url":"https://www.juqingdianying.example/",
+      "description":"剧情电影观影指南，提供高分剧情电影推荐与深度剧情片解析。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Brand",
+      "name":"剧情电影",
+      "url":"https://www.juqingdianying.example/",
+      "description":"专注剧情电影的榜单、解析与影评内容品牌。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"什么是剧情电影？","acceptedAnswer":{"@type":"Answer","text":"剧情电影以人物情感、命运转折与社会议题为核心，依靠叙事推进而非动作或特效吸引观众。"}},
+        {"@type":"Question","name":"如何挑选值得看的高分剧情电影？","acceptedAnswer":{"@type":"Answer","text":"可从剧本完成度、表演层次、镜头语言与议题深度四个维度评估，再结合自身观影偏好与时长安排。"}},
+        {"@type":"Question","name":"剧情电影适合在什么场景观看？","acceptedAnswer":{"@type":"Answer","text":"适合安静环境下的完整观看，建议关闭弹幕，保留字幕与片尾，以便理解剧情电影的情绪累积与收束。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="剧情电影首页">
+      <span class="logo-mark" aria-hidden="true">剧</span>剧情电影
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">
+      ☰ 菜单
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#featured">精选剧情电影</a></li>
+        <li><a href="#analysis">深度解析</a></li>
+        <li><a href="#reviews">观众影评</a></li>
+        <li><a href="#route">观影路线</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#subscribe">订阅片单</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">剧情电影 · 深度观影指南</span>
+        <h1>在光影里读懂人物，<em>剧情电影</em>值得慢下来看</h1>
+        <p>剧情电影从不是靠爆炸和快剪取胜的类型，它把镜头对准普通人的选择与代价，用一整部影片的时间让情绪慢慢沉淀。这份剧情电影指南把高分片单、镜头解析、观众影评与观影路线放在一起，帮助你在有限的夜晚里，挑出真正值得投入两个小时的作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">查看剧情电影榜单</a>
+          <a class="btn btn-ghost" href="#analysis">阅读深度解析</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院银幕上放映的剧情电影画面与观众席剪影" width="900" height="675" loading="eager">
+        <figcaption class="hero-badge">
+          <strong>本周主题</strong>　人物驱动型剧情电影的叙事节奏与情绪累积，是判断一部剧情电影好坏的关键。
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>128</b><span>入库剧情电影片单</span></div>
+        <div class="stat"><b>9.1</b><span>片单平均评分</span></div>
+        <div class="stat"><b>46</b><span>深度剧情片解析</span></div>
+        <div class="stat"><b>12</b><span>主题观影路线</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选片单 -->
+  <section id="featured" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Featured List</span>
+        <h2>高分剧情电影精选榜单</h2>
+        <p>以下片单按题材分组，涵盖家庭、成长、现实与时代四类常见剧情电影方向。你可以直接输入片名或关键词过滤，也可以用标签筛选，快速找到当下想看的剧情电影。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索剧情电影</label>
+          <input id="searchInput" type="search" placeholder="搜索片名、导演或题材，例如：家庭" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="按题材筛选剧情电影">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="家庭" aria-pressed="false">家庭</button>
+          <button class="chip" data-tag="成长" aria-pressed="false">成长</button>
+          <button class="chip" data-tag="现实" aria-pressed="false">现实</button>
+          <button class="chip" data-tag="时代" aria-pressed="false">时代</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">当前展示全部 8 部剧情电影。</p>
+
+      <div class="grid" id="filmGrid">
+        <article class="card" data-tag="家庭" data-key="迟春日记 家庭 母女 江语">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="剧情电影《迟春日记》中母女在厨房对话的剧照" width="600" height="375" loading="lazy">
+            <span class="card-score">9.2</span>
+          </div>
+          <div class="card-body">
+            <span class="badge">家庭</span>
+            <h3>迟春日记</h3>
+            <p>一部以厨房为叙事空间的剧情电影，母女两人用二十年未说完的话，拼出一个小城家庭的完整形状。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="n">42</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="成长" data-key="长跑少年 成长 校园 沈疏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="剧情电影《长跑少年》中少年在黄昏操场奔跑的画面" width="600" height="375" loading="lazy">
+            <span class="card-score">8.9</span>
+          </div>
+          <div class="card-body">
+            <span class="badge">成长</span>
+            <h3>长跑少年</h3>
+            <p>没有奇迹式逆袭，只有日复一日的训练与自我怀疑，这部成长题材剧情电影把青春拍得克制而诚实。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="n">37</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="现实" data-key="夜班车站 现实 城市 何沐">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=70" alt="剧情电影《夜班车站》中深夜公交站台的路灯与候车人" width="600" height="375" loading="lazy">
+            <span class="card-score">9.0</span>
+          </div>
+          <div class="card-body">
+            <span class="badge">现实</span>
+            <h3>夜班车站</h3>
+            <p>三个陌生人在同一座车站等了整夜，谁的困境都没有被解决，但这部现实题材剧情电影让彼此被看见。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="n">51</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="时代" data-key="铁轨以北 时代 工厂 邵知行">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="剧情电影《铁轨以北》中旧厂区与远行列车的时代感画面" width="600" height="375" loading="lazy">
+            <span class="card-score">8.8</span>
+          </div>
+          <div class="card-body">
+            <span class="badge">时代</span>
+            <h3>铁轨以北</h3>
+            <p>工厂关停的那年冬天，一群人的去向被重新书写，这部时代剧情电影用小人物记录大转折的余温。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="n">29</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="家庭" data-key="寒露之后 家庭 三代 林知禾">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="剧情电影《寒露之后》中三代人围坐餐桌的家庭场景" width="600" height="375" loading="lazy">
+            <span class="card-score">8.7</span>
+          </div>
+          <div class="card-body">
+            <span class="badge">家庭</span>
+            <h3>寒露之后</h3>
+            <p>从一场秋收开始，到一次告别结束，家庭剧情电影把代际之间的误解摊开，也留下和解的可能。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="n">33</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="成长" data-key="第一次做决定 成长 青年 温亦然">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=70" alt="剧情电影《第一次做决定》中青年独自站在街角的剧照" width="600" height="375" loading="lazy">
+            <span class="card-score">8.6</span>
+          </div>
+          <div class="card-body">
+            <span class="badge">成长</span>
+            <h3>第一次做决定</h3>
+            <p>一个年轻人离开家乡的夏天，成长型剧情电影把犹豫拍成了整部影片最真实的部分。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="n">26</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="现实" data-key="回声便利店 现实 小城 苏岸">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=600&q=70" alt="剧情电影《回声便利店》中街边便利店的暖色灯光" width="600" height="375" loading="lazy">
+            <span class="card-score">8.5</span>
+          </div>
+          <div class="card-body">
+            <span class="badge">现实</span>
+            <h3>回声便利店</h3>
+            <p>县城小店里的夜班故事，现实题材剧情电影用细碎的日常，讲清普通人如何彼此托住生活。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="n">22</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="时代" data-key="旧港口 时代 年代 邓知远">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=600&q=70" alt="剧情电影《旧港口》中清晨海港与船只的年代氛围" width="600" height="375" loading="lazy">
+            <span class="card-score">8.4</span>
+          </div>
+          <div class="card-body">
+            <span class="badge">时代</span>
+            <h3>旧港口</h3>
+            <p>一座港口的兴衰，牵动三代人的职业选择，时代剧情电影把大历史落在饭桌与码头的细节里。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="n">18</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyState" hidden>没有找到匹配的剧情电影，试试换成“家庭”“成长”“现实”或更简短的关键词。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 深度解析 -->
+  <section id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Deep Reading</span>
+        <h2>深度剧情片解析</h2>
+        <p>剧情电影的魅力常藏在技术细节里：一场戏的机位、一句台词的停顿、一段没有配乐的沉默。以下解析围绕剧情电影的叙事结构展开，帮助你在二刷时看见更多层次。</p>
+      </div>
+
+      <div class="article-list">
+        <article class="article">
+          <span class="meta">叙事结构 · 阅读约 4 分钟</span>
+          <h3>开头十分钟：剧情电影如何埋下人物动机</h3>
+          <p>多数优秀的剧情电影会在开场十分钟内完成三件事：交代人物的处境、暴露一个未解决的矛盾、给出一个看似无关的细节。这个细节往往在结尾被回收，成为情绪落点。学会识别它，你看剧情电影时的注意力会从“发生了什么”转向“为什么这样拍”。</p>
+          <a class="more" href="#reviews">查看相关影评讨论 →</a>
+        </article>
+
+        <article class="article">
+          <span class="meta">镜头语言 · 阅读约 5 分钟</span>
+          <h3>长镜头不是炫技：它在剧情电影里承担什么</h3>
+          <p>剧情电影使用长镜头，通常是为了保留表演的连续性。当剪辑不再替观众切走尴尬与沉默，角色的迟疑就会完整地压到银幕上。判断一段长镜头是否有效，可以看它是否让人物的关系发生了变化，而不是单纯延长画面时间。</p>
+          <a class="more" href="#featured">回到剧情电影榜单 →</a>
+        </article>
+
+        <article class="article">
+          <span class="meta">表演分析 · 阅读约 4 分钟</span>
+          <h3>克制与爆发：剧情电影表演的两条路径</h3>
+          <p>一类演员把情绪全部收在眼神与呼吸里，另一类在某个节点集中释放。好的剧情电影会给两种表演都留出空间，而不是让爆发淹没前面的铺垫。观看时留意角色的语速变化与手部动作，它们往往比表情更早泄露内心。</p>
+          <a class="more" href="#route">搭配观影路线阅读 →</a>
+        </article>
+
+        <article class="article">
+          <span class="meta">主题解读 · 阅读约 5 分钟</span>
+          <h3>为什么剧情电影偏爱“未完成”的结局</h3>
+          <p>在家庭、成长与现实题材的剧情电影里，结局很少给出明确的胜负判断。留下未解决问题，是把思考权交还给观众。好的开放结局不是含糊，而是所有关键信息都已给出，只差观众自己拼上最后一块。</p>
+          <a class="more" href="#faq">查看常见问题 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观众影评 -->
+  <section id="reviews" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Reviews</span>
+        <h2>观众影评与讨论</h2>
+        <p>真实的观影感受往往比评分更有参考价值。以下几则讨论来自剧情电影的长期观众，点击“展开讨论”可以查看后续回复。</p>
+      </div>
+
+      <div class="review">
+        <p><strong>观影人 · 林间小路：</strong>《迟春日记》里母女和解的那场戏，我反复看了三遍。剧情电影难得的不是煽情，而是让双方都有话说得通的理由，导演把台词让给了停顿。</p>
+        <button class="review-open" type="button" aria-expanded="false">展开讨论（3）</button>
+        <div class="reply-thread" hidden>
+          <div class="reply"><strong>四月放映员：</strong>同意，那场戏的机位几乎没动，靠演员的位置变化完成关系反转。</div>
+          <div class="reply"><strong>城南散场：</strong>我更在意结尾那个空椅子，一句话都没说，但把前面的矛盾收住了。</div>
+          <div class="reply"><strong>阿陶：</strong>这类剧情电影适合安静地看第二遍，第一次会漏掉很多生活化的细节。</div>
+        </div>
+      </div>
+
+      <div class="review">
+        <p><strong>观影人 · 夜灯：</strong>《夜班车站》真正打动我的，是三个角色从头到尾都没有变好。现实题材的剧情电影愿意承认这一点，反而让人觉得被尊重。</p>
+        <button class="review-open" type="button" aria-expanded="false">展开讨论（2）</button>
+        <div class="reply-thread" hidden>
+          <div class="reply"><strong>等末班车：</strong>站台的灯从冷白变成暖黄，是全片唯一明确的时间标记。</div>
+          <div class="reply"><strong>小满：</strong>配乐极少，环境音几乎撑起全片情绪，这种处理在剧情电影里挺少见。</div>
+        </div>
+      </div>
+
+      <div class="review">
+        <p><strong>观影人 · 旧胶片：</strong>《铁轨以北》把时代转折拍得很近，没有宏大叙事，只有打卡、搬迁和送别。剧情电影把历史缩进个人生活，才真正有重量。</p>
+        <button class="review-open" type="button" aria-expanded="false">展开讨论（1）</button>
+        <div class="reply-thread" hidden>
+          <div class="reply"><strong>北纬三号：</strong>片尾那个长长的空厂区镜头，是我今年看剧情电影最安静的两分钟。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影路线 -->
+  <section id="route">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Watch Route</span>
+        <h2>三种主题观影路线</h2>
+        <p>不必从榜单逐一啃完。按情绪目标挑选路线，用两三部剧情电影串成一个晚上，比随机点开更容易获得完整的观影体验。</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="安静房间内的观影场景，适合家庭主题剧情电影路线" width="600" height="375" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">家庭线</span>
+            <h3>餐桌上的三代人</h3>
+            <p>建议顺序：《寒露之后》→《迟春日记》。先用三代同堂的群像建立耐心，再进入两人的细腻对话。这条路线适合周末午后，分两段观看，中间留出十五分钟走一走。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=70" alt="城市夜晚街道与行人，适合现实题材剧情电影路线" width="600" height="375" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">现实线</span>
+            <h3>城市里的普通人</h3>
+            <p>建议顺序：《夜班车站》→《回声便利店》。同为小空间叙事，前者强调陌生人的短暂交会，后者强调日常的长期照护。连着看更容易体会剧情电影如何用环境写人。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=600&q=70" alt="公路与远行车辆，象征成长主题剧情电影的出发" width="600" height="375" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">成长线</span>
+            <h3>出发与回望</h3>
+            <p>建议顺序：《第一次做决定》→《长跑少年》。一部讲离开，一部讲坚持，拼在一起刚好覆盖成长的两面。看完可以回看第一部的开场十分钟，很多犹豫在结尾会出现第二次。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2>关于剧情电影的常见问题</h2>
+        <p>整理观众在挑选与观看剧情电影时最常提出的问题，点击标题即可展开答案。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>什么是剧情电影？和文艺片有区别吗？</span><span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">剧情电影以人物情感、命运转折与社会议题为核心，靠叙事与表演推进；文艺片则更侧重影像风格与表达方式。两者并不对立，很多作品同时具备剧情电影的叙事完成度与文艺片的影像自觉。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>怎样快速判断一部剧情电影是否值得花时间？</span><span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">可以从四个维度看：剧本是否让每个角色的选择都有代价、表演是否留有余地、镜头是否参与叙事、议题是否避开了口号化表达。四项中有一项扎实，通常就值得一看。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>剧情电影适合分两次看完吗？</span><span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">多数剧情电影的情绪依靠累积，建议一次看完；但家庭或时代题材的长片，若时长超过两小时，可以在一个场景结束后暂停，避免混乱之处漏掉台词中的伏笔。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>看剧情电影时如何更好地理解镜头语言？</span><span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">留意三件事：镜头距离的变化、人物在画面中的位置、场景里声音的疏密。当这三者同时在某个瞬间改变，往往就是剧情电影的关键转折点。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>片单会更新吗？多久更新一次？</span><span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">片单按季度更新，每逢新一批剧情电影上线或影展回顾结束，会补充解析与影评。订阅片单后可在更新时收到一次汇总提示。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅剧情电影片单</h2>
+          <p>每季度一封邮件，包含新增剧情电影、深度解析与主题观影路线。不推送广告，可随时退订。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;left:-9999px">邮箱</label>
+          <input id="subEmail" type="email" placeholder="输入你的邮箱地址" autocomplete="email">
+          <button class="btn" type="submit">立即订阅</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top" style="color:#fff">
+          <span class="logo-mark" aria-hidden="true">剧</span>剧情电影
+        </a>
+        <p>专注剧情电影的榜单、深度解析与观影路线。我们相信好故事值得被认真看完，也值得被反复讨论。</p>
+      </div>
+      <div>
+        <h4>片单导航</h4>
+        <ul>
+          <li><a href="#featured">高分剧情电影榜</a></li>
+          <li><a href="#featured">家庭题材剧情电影</a></li>
+          <li><a href="#featured">成长题材剧情电影</a></li>
+          <li><a href="#featured">现实与时代题材</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#analysis">剧情片深度解析</a></li>
+          <li><a href="#reviews">观众影评讨论</a></li>
+          <li><a href="#route">主题观影路线</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#subscribe">订阅季度片单</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#faq">片单更新说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 剧情电影 · 观影内容整理与推荐</span>
+      <span>页面内容为剧情电影主题推荐与解析，评分与讨论仅供观影参考。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 阅读进度条 */
+  var progress = document.getElementById('progress');
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var pct = max > 0 ? (h.scrollTop || document.body.scrollTop) / max * 100 : 0;
+    progress.style.width = pct + '%';
+    if((h.scrollTop || document.body.scrollTop) > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var grid = document.getElementById('filmGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var hint = document.getElementById('filterHint');
+  var empty = document.getElementById('emptyState');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var okTag = (activeTag === 'all') || (tag === activeTag);
+      var okQ = q === '' || key.indexOf(q) !== -1;
+      if(okTag && okQ){
+        card.hidden = false;
+        shown++;
+      } else {
+        card.hidden = true;
+      }
+    });
+    empty.hidden = shown !== 0;
+    var label = activeTag === 'all' ? '全部题材' : '「' + activeTag + '」题材';
+    hint.textContent = '当前筛选：' + label + (q ? '，关键词“' + searchInput.value.trim() + '”' : '') + '，共展示 ' + shown + ' 部剧情电影。';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.getAttribute('data-tag');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button.act');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var n = btn.querySelector('.n');
+      var count = parseInt(n.textContent, 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        n.textContent = count - 1;
+        btn.firstChild.textContent = '♡ 点赞 ';
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        n.textContent = count + 1;
+        btn.firstChild.textContent = '♥ 已赞 ';
+        showToast('已为这部剧情电影点赞');
+      }
+    } else if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的剧情电影收藏' : '已取消收藏');
+    }
+  });
+
+  /* 影评讨论展开 */
+  document.querySelectorAll('.review-open').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var thread = btn.nextElementSibling;
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      thread.hidden = open;
+      var base = btn.textContent.replace(/收起讨论|展开讨论/,'');
+      btn.textContent = open ? ('展开讨论' + base) : ('收起讨论' + base);
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subForm');
+  var email = document.getElementById('subEmail');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      msg.textContent = '请填写有效的邮箱地址，例如 yourname@mail.com';
+      email.focus();
+      return;
+    }
+    msg.textContent = '订阅成功，最近一期剧情电影片单将发送至 ' + v;
+    email.value = '';
+    showToast('订阅成功，感谢关注剧情电影片单');
+  });
+})();
+</script>
+</body>
+</html>
