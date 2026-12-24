@@ -1,0 +1,949 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精产国品一产品区_国货精品直供_精产国品一产品区品质好物</title>
+<meta name="description" content="精产国品一产品区是国货精品集中展示与直供平台，涵盖精选日用、匠心工艺与品质好物，严选产地源头，透明溯源，提供可信赖的中文品牌购物体验。">
+<meta name="keywords" content="精产国品一产品区,国货精品,国品直供,品质好物,产地溯源">
+<meta name="author" content="精产国品一产品区">
+<meta property="og:title" content="精产国品一产品区_国货精品直供">
+<meta property="og:description" content="国货精品集中展示与直供平台，严选产地源头，透明溯源，值得信赖。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#14503f;
+  --brand-light:#e6f2ee;
+  --accent:#c8873f;
+  --accent-light:#f6ebdd;
+  --ink:#1c2b28;
+  --ink-soft:#4a5c58;
+  --line:#d9e4e0;
+  --bg:#f7faf9;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,111,92,.10);
+  --shadow-lg:0 18px 46px rgba(20,80,63,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+p{margin:0 0 1em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,250,249,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.8rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand-dark);
+}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#2f9a80);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(31,111,92,.35);
+}
+.logo em{font-style:normal;font-size:.72rem;font-weight:500;color:var(--ink-soft);display:block;letter-spacing:1px;}
+
+.nav{display:flex;align-items:center;gap:.35rem;}
+.nav a{
+  padding:.5rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .25s,color .25s,transform .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+.nav a.is-active{background:var(--brand);color:#fff;}
+
+.nav-toggle{
+  display:none;background:var(--brand);border:0;color:#fff;
+  width:2.7rem;height:2.7rem;border-radius:12px;cursor:pointer;
+  font-size:1.2rem;line-height:1;align-items:center;justify-content:center;
+}
+.nav-toggle:hover{background:var(--brand-dark);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 12%,rgba(200,135,63,.22),transparent 46%),
+    linear-gradient(160deg,var(--brand-dark),var(--brand) 62%,#2c8a71);
+  color:#fff;padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.6rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -6% -40% auto;width:52vw;height:52vw;
+  border-radius:50%;background:rgba(255,255,255,.06);pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.2rem);
+  align-items:center;position:relative;z-index:2;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.32rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:.5px;margin-bottom:.7rem;}
+.hero h1 span{color:#ffd9a8;}
+.hero-lead{font-size:clamp(.98rem,1.6vw,1.08rem);color:rgba(255,255,255,.88);max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s,color .25s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#2a1a06;box-shadow:0 10px 24px rgba(200,135,63,.34);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(200,135,63,.46);background:#d8964f;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2.2rem;
+  border-top:1px solid rgba(255,255,255,.2);padding-top:1.4rem;max-width:32rem;
+}
+.hero-stats b{display:block;font-size:clamp(1.25rem,2.6vw,1.7rem);color:#ffd9a8;line-height:1.2;}
+.hero-stats small{font-size:.8rem;color:rgba(255,255,255,.78);letter-spacing:.5px;}
+
+.hero-visual{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.25);position:relative;
+}
+.hero-visual img{width:100%;height:clamp(240px,42vw,420px);object-fit:cover;transition:transform .8s ease;}
+.hero-visual:hover img{transform:scale(1.05);}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.94);color:var(--brand-dark);
+  padding:.6rem .95rem;border-radius:12px;font-size:.82rem;font-weight:600;
+  box-shadow:0 6px 20px rgba(0,0,0,.18);
+}
+
+/* ---------- Section 基础 ---------- */
+.section{padding:clamp(2.8rem,6vw,4.6rem) 0;}
+.section-head{max-width:46rem;margin-bottom:2.2rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand);
+  font-weight:700;text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.1rem);color:var(--brand-dark);}
+.section-head p{color:var(--ink-soft);margin-bottom:0;}
+.section-alt{background:var(--white);}
+
+/* ---------- 数据条 ---------- */
+.trust-bar{
+  background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.trust-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0;
+}
+.trust-item{display:flex;gap:.8rem;align-items:flex-start;}
+.trust-item .ico{
+  width:2.5rem;height:2.5rem;flex:0 0 auto;border-radius:12px;
+  background:var(--brand-light);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:1.15rem;
+}
+.trust-item h4{margin:0 0 .15em;font-size:.98rem;color:var(--ink);}
+.trust-item p{margin:0;font-size:.84rem;color:var(--ink-soft);line-height:1.6;}
+
+/* ---------- 产品网格 ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.8rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.85rem;cursor:pointer;
+  transition:all .25s;font-family:inherit;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag.is-active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,92,.26);}
+.search-box{position:relative;min-width:min(100%,240px);}
+.search-box input{
+  width:100%;padding:.62rem 2.4rem .62rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--white);font-size:.9rem;
+  font-family:inherit;color:var(--ink);transition:border-color .25s,box-shadow .25s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,92,.14);}
+.search-box .s-ico{position:absolute;right:.9rem;top:50%;transform:translateY(-50%);color:var(--ink-soft);font-size:.95rem;pointer-events:none;}
+
+.product-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.3rem;
+}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s cubic-bezier(.2,.7,.3,1),box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#bfd6cf;}
+.card-media{position:relative;overflow:hidden;background:var(--brand-light);}
+.card-media img{width:100%;height:190px;object-fit:cover;transition:transform .6s ease;}
+.card:hover .card-media img{transform:scale(1.07);}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand-dark);font-size:.75rem;font-weight:700;padding:.24rem .62rem;border-radius:8px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.02rem;margin-bottom:.35em;color:var(--ink);}
+.card-body p{font-size:.86rem;color:var(--ink-soft);margin-bottom:.85rem;flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:.75rem;}
+.price{font-weight:800;color:var(--accent);font-size:1.02rem;}
+.origin{font-size:.78rem;color:var(--ink-soft);background:var(--accent-light);padding:.16rem .55rem;border-radius:999px;}
+.card-actions{display:flex;gap:.5rem;}
+.act{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.35rem;
+  padding:.5rem .6rem;border-radius:10px;border:1px solid var(--line);
+  background:var(--white);color:var(--ink-soft);font-size:.82rem;cursor:pointer;
+  font-family:inherit;transition:all .25s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.act.like.is-on{background:#ffecea;border-color:#f2b6ad;color:#c2453a;}
+.act.fav.is-on{background:var(--accent-light);border-color:var(--accent);color:#8f5b18;}
+.act .num{font-variant-numeric:tabular-nums;}
+
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--white);
+}
+
+/* ---------- 溯源/优势 ---------- */
+.flow{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;
+}
+.flow-step{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.2rem;position:relative;transition:transform .3s,box-shadow .3s;
+}
+.flow-step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.flow-step .step-no{
+  font-size:2rem;font-weight:800;color:var(--brand-light);line-height:1;
+  margin-bottom:.4rem;letter-spacing:-1px;
+}
+.flow-step h3{font-size:1rem;margin-bottom:.4em;color:var(--brand-dark);}
+.flow-step p{font-size:.86rem;color:var(--ink-soft);margin:0;}
+
+/* ---------- 资讯 ---------- */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem;}
+.news-card{
+  background:var(--white);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;
+}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);}
+.news-card img{width:100%;height:170px;object-fit:cover;}
+.news-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.news-date{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.5px;margin-bottom:.4rem;}
+.news-body h3{font-size:1.03rem;margin-bottom:.45em;}
+.news-body p{font-size:.87rem;color:var(--ink-soft);flex:1;}
+.link-more{
+  color:var(--brand-dark);font-weight:700;font-size:.87rem;
+  display:inline-flex;align-items:center;gap:.3rem;transition:gap .25s,color .25s;
+}
+.link-more:hover{gap:.6rem;color:var(--accent);}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.8rem;max-width:56rem;}
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:box-shadow .3s,border-color .3s;
+}
+.faq-item.open{border-color:#bfd6cf;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-dark);}
+.faq-q .chev{transition:transform .3s;color:var(--brand);font-size:1.1rem;flex:0 0 auto;}
+.faq-item.open .chev{transform:rotate(180deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .38s ease,padding .3s;
+  padding:0 1.2rem;color:var(--ink-soft);font-size:.9rem;
+}
+.faq-item.open .faq-a{max-height:22rem;padding:0 1.2rem 1.1rem;}
+
+/* ---------- 订阅/CTA ---------- */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{font-size:clamp(1.35rem,2.8vw,1.9rem);color:#fff;margin-bottom:.4em;}
+.cta-band p{color:rgba(255,255,255,.85);margin:0;}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap;}
+.subscribe input{
+  flex:1;min-width:180px;padding:.8rem 1.1rem;border-radius:999px;border:0;
+  font-size:.92rem;font-family:inherit;
+}
+.subscribe input:focus{outline:3px solid rgba(255,255,255,.6);}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#12312a;color:rgba(255,255,255,.78);padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{
+  display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem;padding-bottom:1.8rem;
+  border-bottom:1px solid rgba(255,255,255,.14);
+}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.8em;letter-spacing:.5px;}
+.site-footer p{font-size:.86rem;line-height:1.8;}
+.site-footer a{font-size:.86rem;color:rgba(255,255,255,.76);transition:color .25s;}
+.site-footer a:hover{color:#ffd9a8;}
+.footer-links li{margin-bottom:.45rem;}
+.footer-bottom{
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  padding-top:1.1rem;font-size:.8rem;color:rgba(255,255,255,.6);
+}
+.footer-bottom .kw{color:rgba(255,255,255,.72);}
+
+/* ---------- Toast & Back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.3rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  display:grid;place-items:center;box-shadow:var(--shadow-lg);z-index:100;
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .3s,transform .3s,visibility .3s,background .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--brand-dark);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-visual{order:-1;}
+  .trust-grid{grid-template-columns:repeat(2,1fr);}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:var(--white);border-bottom:1px solid var(--line);
+    padding:.8rem 4vw 1.1rem;box-shadow:0 14px 28px rgba(20,80,63,.12);
+    display:none;
+  }
+  .nav.is-open{display:flex;}
+  .nav a{padding:.72rem .9rem;border-radius:10px;}
+  .header-inner{position:relative;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem;}
+  .product-grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem;}
+  .site-footer{padding-top:2rem;}
+}
+@media (max-width:560px){
+  .trust-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .product-grid{grid-template-columns:1fr;}
+  .card-media img{height:200px;}
+  .hero-actions .btn{flex:1;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box{min-width:0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"精产国品一产品区",
+  "alternateName":"精产国品一产品区国货精品直供平台",
+  "description":"精产国品一产品区是国货精品集中展示与直供平台，涵盖精选日用、匠心工艺与品质好物，严选产地源头，透明溯源。",
+  "url":"https://www.jingchanguopin.example/",
+  "foundingDate":"2019",
+  "logo":"https://www.jingchanguopin.example/logo.png",
+  "address":{"@type":"PostalAddress","addressCountry":"CN"},
+  "sameAs":["https://weibo.com/","https://www.zhihu.com/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"精产国品一产品区",
+  "url":"https://www.jingchanguopin.example/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.jingchanguopin.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="精产国品一产品区 首页">
+      <span class="logo-mark" aria-hidden="true">精</span>
+      <span>精产国品一产品区<em>国货精品 · 直供溯源</em></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="is-active">首页</a>
+      <a href="#products">精选好物</a>
+      <a href="#origin">产地溯源</a>
+      <a href="#news">国品资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">订阅合作</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-eyebrow">精产国品一产品区 · 源头严选</span>
+        <h1>精产国品一产品区，国货好物的<span>品质主场</span></h1>
+        <p class="hero-lead">精产国品一产品区以产地直供为核心，从用料、工艺到包装层层把关，把分散在各地的优质制造汇聚到同一片货架，让选择国货精品变得简单而放心。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览精产国品一产品区严选</a>
+          <a class="btn btn-ghost" href="#origin">了解产地溯源体系</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,260+</b><small>已上架国品</small></div>
+          <div><b>186</b><small>合作产业带</small></div>
+          <div><b>98.2%</b><small>复购满意率</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=70" alt="精产国品一产品区自动化生产线正在完成精品装配工序" loading="eager">
+        <span class="hero-badge">今日上新 · 匠心系列 12 款</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust bar -->
+  <section class="trust-bar" aria-label="精产国品一产品区服务保障">
+    <div class="wrap trust-grid">
+      <div class="trust-item">
+        <span class="ico" aria-hidden="true">✦</span>
+        <div><h4>源头直供</h4><p>与产业带工厂直接对接，减少中间环节</p></div>
+      </div>
+      <div class="trust-item">
+        <span class="ico" aria-hidden="true">☑</span>
+        <div><h4>三重质检</h4><p>入仓初检、抽检复检、出货终检逐关确认</p></div>
+      </div>
+      <div class="trust-item">
+        <span class="ico" aria-hidden="true">◎</span>
+        <div><h4>透明溯源</h4><p>每件国品可查看产地、批次与工艺说明</p></div>
+      </div>
+      <div class="trust-item">
+        <span class="ico" aria-hidden="true">↻</span>
+        <div><h4>无忧售后</h4><p>七天无理由、破损补寄与专属顾问响应</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="section" id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Selected Goods</span>
+        <h2>精产国品一产品区精选货架</h2>
+        <p>按品类标签筛选，或直接输入关键词查找你想要的国货精品。每一件上架商品都标注了产地与核心用料，方便快速判断。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" id="tagBar" role="group" aria-label="品类筛选">
+          <button class="tag is-active" data-tag="all">全部</button>
+          <button class="tag" data-tag="家居">家居日用</button>
+          <button class="tag" data-tag="茶饮">茶饮食品</button>
+          <button class="tag" data-tag="服饰">服饰织造</button>
+          <button class="tag" data-tag="工艺">匠心工艺</button>
+        </div>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索国品名称、产地或材质…" aria-label="搜索精产国品一产品区商品">
+          <span class="s-ico" aria-hidden="true">⌕</span>
+        </div>
+      </div>
+
+      <div class="product-grid" id="grid">
+
+        <article class="card" data-tag="家居" data-key="原生竹纤维 茶席 家居 福建">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?auto=format&fit=crop&w=700&q=70" alt="原生竹纤维手工编织茶席，产自福建精产国品一产品区合作工厂" loading="lazy">
+            <span class="card-tag">家居日用</span>
+          </div>
+          <div class="card-body">
+            <h3>原生竹纤维手编茶席</h3>
+            <p>选自三年生毛竹，经蒸煮脱糖与阴干定型，纹理细密、吸水速干，铺于茶台自然平整。</p>
+            <div class="card-meta"><span class="price">¥168</span><span class="origin">福建 · 南平</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♡</span> 喜欢 <span class="num">326</span></button>
+              <button class="act fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="茶饮" data-key="高山乌龙 冷泡 茶饮 云南">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=700&q=70" alt="云南高山乌龙冷泡茶礼盒，精产国品一产品区茶饮类精品展示" loading="lazy">
+            <span class="card-tag">茶饮食品</span>
+          </div>
+          <div class="card-body">
+            <h3>高山乌龙冷泡茶礼盒</h3>
+            <p>海拔一千八百米茶园手工采青，轻发酵保留花蜜香，八小时内低温冷萃，入口清甜不涩。</p>
+            <div class="card-meta"><span class="price">¥128</span><span class="origin">云南 · 临沧</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♡</span> 喜欢 <span class="num">512</span></button>
+              <button class="act fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="服饰" data-key="精梳长绒棉 衬衫 服饰 江苏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=700&q=70" alt="江苏精梳长绒棉白衬衫，精产国品一产品区服饰织造类目商品" loading="lazy">
+            <span class="card-tag">服饰织造</span>
+          </div>
+          <div class="card-body">
+            <h3>精梳长绒棉基础衬衫</h3>
+            <p>新疆长绒棉与精梳工艺配合，纱支细腻挺括，领口双针加固，久穿不易变形起球。</p>
+            <div class="card-meta"><span class="price">¥299</span><span class="origin">江苏 · 南通</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♡</span> 喜欢 <span class="num">874</span></button>
+              <button class="act fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="工艺" data-key="莱州玉雕 摆件 工艺 山东">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=700&q=70" alt="山东莱州玉雕手工摆件，精产国品一产品区匠心工艺代表作" loading="lazy">
+            <span class="card-tag">匠心工艺</span>
+          </div>
+          <div class="card-body">
+            <h3>莱州玉雕山水摆件</h3>
+            <p>选料讲究，随形施艺，师傅手工打磨七十二道工序，山水层次分明，案头陈设雅致耐看。</p>
+            <div class="card-meta"><span class="price">¥880</span><span class="origin">山东 · 莱州</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♡</span> 喜欢 <span class="num">246</span></button>
+              <button class="act fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="家居" data-key="铸铁 珐琅 锅具 家居 河北">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1584990347449-a2d4c2c6b0a0?auto=format&fit=crop&w=700&q=70" alt="河北生铁铸造珐琅锅具，精产国品一产品区家居耐用国品" loading="lazy">
+            <span class="card-tag">家居日用</span>
+          </div>
+          <div class="card-body">
+            <h3>生铁铸造珐琅炖锅</h3>
+            <p>一体化浇铸锅体受热均匀，内壁哑光珐琅耐磨易洁，烤箱电磁炉通用，慢炖锁汁更充分。</p>
+            <div class="card-meta"><span class="price">¥459</span><span class="origin">河北 · 保定</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♡</span> 喜欢 <span class="num">638</span></button>
+              <button class="act fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="茶饮" data-key="武夷 岩茶 茶饮 福建">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=700&q=70" alt="福建武夷岩茶炭焙罐装，精产国品一产品区茶饮食品类" loading="lazy">
+            <span class="card-tag">茶饮食品</span>
+          </div>
+          <div class="card-body">
+            <h3>武夷岩茶炭焙罐装</h3>
+            <p>传统炭焙三道火，岩韵明显，汤色橙亮，回甘持久；马口铁密封罐装，开罐后仍可防潮保鲜。</p>
+            <div class="card-meta"><span class="price">¥218</span><span class="origin">福建 · 武夷山</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♡</span> 喜欢 <span class="num">405</span></button>
+              <button class="act fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="服饰" data-key="桑蚕丝 丝巾 服饰 浙江">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=700&q=70" alt="浙江桑蚕丝数码印花丝巾，精产国品一产品区服饰织造精选" loading="lazy">
+            <span class="card-tag">服饰织造</span>
+          </div>
+          <div class="card-body">
+            <h3>桑蚕丝数码印花丝巾</h3>
+            <p>选用六A级生丝织就，手感柔滑垂坠；数码印花色彩过渡自然，手工卷边细致工整。</p>
+            <div class="card-meta"><span class="price">¥358</span><span class="origin">浙江 · 湖州</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♡</span> 喜欢 <span class="num">729</span></button>
+              <button class="act fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="工艺" data-key="宣纸 文房 工艺 安徽">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="安徽手工宣纸文房套装，精产国品一产品区匠心工艺类商品" loading="lazy">
+            <span class="card-tag">匠心工艺</span>
+          </div>
+          <div class="card-body">
+            <h3>古法手工宣纸文房套装</h3>
+            <p>青檀树皮与沙田稻草混合，历经浸泡、蒸煮、日光漂白等百余道工序，纸面润墨不洇。</p>
+            <div class="card-meta"><span class="price">¥268</span><span class="origin">安徽 · 宣城</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♡</span> 喜欢 <span class="num">183</span></button>
+              <button class="act fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Origin / flow -->
+  <section class="section section-alt" id="origin">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Traceability</span>
+        <h2>精产国品一产品区的产地溯源链路</h2>
+        <p>从原料到上架，精产国品一产品区把每一段流程拆开来看，让品质不只是一句形容，而是可以被查证的过程。</p>
+      </div>
+      <div class="flow">
+        <div class="flow-step">
+          <div class="step-no">01</div>
+          <h3>产地选点</h3>
+          <p>走访各地成熟产业带，比对原料环境、产线与工艺延续性，形成稳定的国品供给网络。</p>
+        </div>
+        <div class="flow-step">
+          <div class="step-no">02</div>
+          <h3>首样评估</h3>
+          <p>样品进入实验台完成耐用度、成分与还原测试，并记录批次数据供后续对比使用。</p>
+        </div>
+        <div class="flow-step">
+          <div class="step-no">03</div>
+          <h3>过程抽检</h3>
+          <p>驻厂人员按天随机抽检，关键工序留存影像与记录，异常批次即刻暂停下线。</p>
+        </div>
+        <div class="flow-step">
+          <div class="step-no">04</div>
+          <h3>入仓复核</h3>
+          <p>到仓后再次核验包装、附件与说明书，合格后方可进入精产国品一产品区公共货架。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">News &amp; Notes</span>
+        <h2>国品资讯与选品手记</h2>
+        <p>记录精产国品一产品区最新的选品动态、产业带见闻和实用选购建议，帮助你把好物选得更准。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?auto=format&fit=crop&w=800&q=70" alt="精产国品一产品区选品团队在产业带车间查看生产记录" loading="lazy">
+          <div class="news-body">
+            <span class="news-date">2026-12-18</span>
+            <h3>工业设计走进产业带：一批新国品完成视觉升级</h3>
+            <p>本季度精产国品一产品区联合多家制造企业更新外观与结构设计，新的包装线同步启用，减少运输损耗，也让单品识别度更高。</p>
+            <a class="link-more" href="#products">查看相关国品 →</a>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="精产国品一产品区品控人员研究材料的耐用性能" loading="lazy">
+          <div class="news-body">
+            <span class="news-date">2026-12-09</span>
+            <h3>一份耐用品报告：材料使用年限如何被量化</h3>
+            <p>团队以家庭日常使用场景为基准，对三十二类国品做了连续测试。结果显示，用料透明度越高的商品，消费者长期满意度也越稳定。</p>
+            <a class="link-more" href="#faq">阅读选购问答 →</a>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=800&q=70" alt="精产国品一产品区仓库内整齐码放的精品包装箱" loading="lazy">
+          <div class="news-body">
+            <span class="news-date">2026-11-26</span>
+            <h3>冬季仓储升级，国品发货时效再缩短</h3>
+            <p>新启用的区域分拨仓覆盖华东与华南主要城市，精产国品一产品区订单平均备货时间由四十八小时压缩至二十九小时，冷链单品的温控记录同步可查。</p>
+            <a class="link-more" href="#join">了解合作方式 →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于精产国品一产品区的常见问题</h2>
+        <p>以下是消费者与合作伙伴最常提出的问题，点击即可展开查看详细答复。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">精产国品一产品区的商品来源如何确认？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>每件商品页面均标注所属产业带与生产批次，通过批次编号可以在溯源模块中查看首样评估记录、过程抽检记录与入仓复核结果，形成完整链路。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收到商品后有不满意的情况怎么办？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>支持七天无理由退换，运输破损可申请补寄。专属顾问会在二十四小时内联系确认，并同步更新处理进度，无需重复说明问题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新品上架需要经过哪些审核？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>新品需通过资料完整性核验、样品实测与工厂实地走访三道环节。任一环节未达标即退回改进，改进完成后重新提交评估。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">企业客户能否获得定制化采购方案？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>可以。精产国品一产品区提供按场景组合的采购清单，支持批量包装定制与分批交付，并配备专人跟进生产排期与验收标准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何第一时间获取上新信息？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>在页面底部订阅栏留下联系方式，新品上架、限时活动与选品手记会按周推送，你也可以随时取消订阅，不会影响账号其他功能。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>加入精产国品一产品区的品质圈</h2>
+          <p>订阅选品手记，获取每周上新清单、产业带走访见闻与实用选购建议。你的邮箱只用于接收精产国品一产品区内容推送。</p>
+        </div>
+        <form class="subscribe" id="subscribeForm" novalidate>
+          <input type="email" id="emailInput" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>精产国品一产品区</h4>
+        <p>专注国货精品的集合与直供，覆盖家居日用、茶饮食品、服饰织造与匠心工艺四大品类，坚持源头选点、过程留痕与透明溯源。</p>
+      </div>
+      <div>
+        <h4>浏览内容</h4>
+        <ul class="footer-links">
+          <li><a href="#products">精选好物货架</a></li>
+          <li><a href="#origin">产地溯源链路</a></li>
+          <li><a href="#news">国品资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>选购支持</h4>
+        <ul class="footer-links">
+          <li><a href="#faq">常见问题集</a></li>
+          <li><a href="#join">订阅与合作</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务时间</h4>
+        <ul class="footer-links">
+          <li>工作日 09:00 – 18:30</li>
+          <li>周末 10:00 – 17:00</li>
+          <li>邮箱 service@jingchanguopin.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="kw">精产国品一产品区 · 国货精品直供 · 产地溯源 · 品质好物</span>
+      <span>© 2026 精产国品一产品区 保留所有权利</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(mainNav.classList.contains('is-open')){
+        mainNav.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('is-active');});
+      a.classList.add('is-active');
+    });
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---- 标签筛选 ---- */
+  var tagBar = document.getElementById('tagBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
+  var grid = document.getElementById('grid');
+  var activeTag = 'all';
+  var keyWord = '';
+
+  function render(){
+    var matched = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === 'all') || card.dataset.tag === activeTag;
+      var keyOk = !keyWord || (card.dataset.key || '').toLowerCase().indexOf(keyWord) > -1
+                            || card.querySelector('h3').textContent.toLowerCase().indexOf(keyWord) > -1;
+      var show = tagOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) matched++;
+    });
+    var empty = grid.querySelector('.empty-state');
+    if(matched === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty-state';
+        empty.textContent = '没有找到匹配的国品，试试更换关键词或切换品类标签。';
+        grid.appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+  }
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    tagBar.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('is-active'); });
+    btn.classList.add('is-active');
+    activeTag = btn.dataset.tag;
+    render();
+  });
+
+  var searchInput = document.getElementById('searchInput');
+  searchInput.addEventListener('input', function(){
+    keyWord = searchInput.value.trim().toLowerCase();
+    render();
+    if(keyWord.length > 0){
+      /* 搜索提示（轻量反馈） */
+      clearTimeout(searchInput._t);
+      searchInput._t = setTimeout(function(){
+        var visible = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+        showToast(visible ? '找到 ' + visible + ' 件相关国品' : '未找到匹配的国品');
+      }, 420);
+    }
+  });
+
+  /* ---- 点赞 / 收藏 ---- */
+  document.getElementById('grid').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(likeBtn.classList.contains('is-on')){
+        likeBtn.classList.remove('is-on');
+        likeBtn.firstElementChild.textContent = '♡';
+        numEl.textContent = n - 1;
+      } else {
+        likeBtn.classList.add('is-on');
+        likeBtn.firstElementChild.textContent = '♥';
+        numEl.textContent = n + 1;
+        showToast('已加入你的喜欢清单');
+      }
+      return;
+    }
+    var favBtn = e.target.closest('.act.fav');
+    if(favBtn){
+      var on = favBtn.classList.toggle('is-on');
+      favBtn.firstElementChild.textContent = on ? '★' : '☆';
+      favBtn.lastChild.textContent = on ? ' 已收藏' : ' 收藏';
+      showToast(on ? '已收藏该商品' : '已取消收藏');
+    }
+  });
+
+  /* ---- FAQ 折叠 ---- */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var isOpen = item.classList.contains('open');
+    document.querySelectorAll('#faqList .faq-item.open').forEach(function(it){
+      it.classList.remove('open');
+      it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      btn.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* ---- 订阅表单 ---- */
+  document.getElementById('subscribeForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput');
+    var val = email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      showToast('请填写有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('订阅成功，感谢关注精产国品一产品区');
+    email.value = '';
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
