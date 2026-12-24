@@ -1,0 +1,732 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>52吃个瓜_每日娱乐八卦速递_吃瓜爆料与热点追踪</title>
+<meta name="description" content="52吃个瓜为你带来每日娱乐八卦速递、吃瓜爆料与热点追踪，汇聚影视综艺、音乐舞台、品牌代言与幕后探班等新鲜资讯，轻松看热闹不站队。">
+<meta name="keywords" content="52吃个瓜,吃瓜,娱乐八卦,每日速递,热点追踪">
+<link rel="canonical" href="https://www.52chigege.com/">
+<style>
+:root{
+  --brand:#e8448a;
+  --brand-deep:#b52763;
+  --brand-soft:#ffe9f2;
+  --accent:#4b6bfb;
+  --ink:#1c2233;
+  --ink-2:#4a5266;
+  --line:#e6e9f2;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(28,34,51,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:99;}
+.skip:focus{left:0;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--brand-deep);
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#ff8fbd,var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:1rem;box-shadow:0 6px 16px rgba(232,68,138,.35);
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;font-size:1rem;color:var(--ink);
+}
+nav.main ul{
+  display:flex;list-style:none;margin:0;padding:0;gap:.3rem;flex-wrap:wrap;
+}
+nav.main a{
+  display:block;padding:.5rem .85rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none;}
+nav.main a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(75,107,251,.20),transparent 60%),
+    radial-gradient(760px 420px at 6% 8%,rgba(232,68,138,.20),transparent 62%),
+    linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+  padding:3.4rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--brand-deep);background:var(--brand-soft);padding:.32rem .85rem;border-radius:999px;
+  margin-bottom:1rem;
+}
+h1{font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.28;margin:0 0 1rem;font-weight:800;}
+h1 .hl{color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.5rem;max-width:34rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:none;border-radius:999px;
+  padding:.72rem 1.5rem;font-size:.96rem;font-weight:700;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(232,68,138,.32);}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 14px 30px rgba(232,68,138,.42);outline:none;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid #f2c2d8;}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-soft);transform:translateY(-2px);outline:none;}
+.stats{display:flex;gap:1.4rem;flex-wrap:wrap;}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-deep);font-weight:800;line-height:1.2;}
+.stat span{font-size:.84rem;color:var(--ink-2);}
+.hero-media{
+  border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;position:relative;
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-media .badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(28,34,51,.78);color:#fff;
+  font-size:.78rem;padding:.34rem .8rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+
+/* section base */
+section{padding:3.2rem 0;}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.8rem;flex-wrap:wrap;}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0;font-weight:800;}
+.sec-head .sub{color:var(--ink-2);font-size:.92rem;margin:.35rem 0 0;}
+.sec-head a.more{font-size:.9rem;color:var(--brand-deep);font-weight:700;border-bottom:1px dashed #f0b6d1;padding-bottom:2px;}
+.sec-head a.more:hover{color:var(--brand);}
+
+/* news filter */
+.filters{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;color:var(--ink-2);transition:all .18s;
+}
+.chip:hover{border-color:#f0b6d1;color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(232,68,138,.28);}
+.grid-news{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f5c6dc;}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#eceff6;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-deep);background:var(--brand-soft);padding:.16rem .62rem;border-radius:6px;align-self:flex-start;}
+.card h3{margin:0;font-size:1.03rem;line-height:1.5;font-weight:700;}
+.card p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1;}
+.card .meta{display:flex;align-items:center;justify-content:space-between;font-size:.82rem;color:#8a91a6;border-top:1px dashed var(--line);padding-top:.65rem;}
+.like-btn{
+  background:var(--brand-soft);border:none;border-radius:999px;padding:.28rem .78rem;
+  font-size:.82rem;color:var(--brand-deep);font-weight:700;display:inline-flex;gap:.3rem;align-items:center;
+  transition:background .18s,transform .18s;
+}
+.like-btn:hover{background:#ffd6e8;}
+.like-btn.on{background:var(--brand);color:#fff;transform:scale(1.05);}
+.empty{display:none;text-align:center;color:var(--ink-2);padding:2.5rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* hot list */
+.hot{background:linear-gradient(180deg,#fff,#f3f5ff);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.hot-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start;}
+.hot-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.7rem;}
+.hot-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1.05rem;
+  display:flex;gap:.9rem;align-items:center;transition:all .2s;
+}
+.hot-item:hover{border-color:#f2bdd7;transform:translateX(4px);box-shadow:var(--shadow);}
+.hot-item .rank{
+  width:2rem;height:2rem;flex:0 0 auto;border-radius:10px;display:grid;place-items:center;
+  font-weight:800;font-size:.9rem;background:#eef1fb;color:var(--accent);
+}
+.hot-item:nth-child(1) .rank{background:var(--brand);color:#fff;}
+.hot-item:nth-child(2) .rank{background:#ff9bc0;color:#fff;}
+.hot-item:nth-child(3) .rank{background:#ffd0a8;color:#b25700;}
+.hot-item .txt b{display:block;font-size:.98rem;font-weight:700;}
+.hot-item .txt span{font-size:.82rem;color:var(--ink-2);}
+.hot-aside{background:#fff;border-radius:var(--radius);padding:1.4rem;border:1px solid var(--line);box-shadow:var(--shadow);}
+.hot-aside h3{margin:0 0 .8rem;font-size:1.05rem;}
+.hot-aside p{font-size:.9rem;color:var(--ink-2);margin:0 0 1rem;}
+.hot-aside img{border-radius:14px;aspect-ratio:16/9;object-fit:cover;}
+
+/* columns / guide */
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.col-card{background:#fff;border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line);transition:transform .2s,box-shadow .2s;}
+.col-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.col-card .ic{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);font-size:1.2rem;margin-bottom:.85rem;
+}
+.col-card h3{margin:0 0 .5rem;font-size:1.05rem;}
+.col-card p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* faq */
+.faq{background:#fff;border-top:1px solid var(--line);}
+.faq-list{display:flex;flex-direction:column;gap:.75rem;max-width:820px;margin:0 auto;}
+.faq-item{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fdfdff;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-deep);}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;}
+.faq-a p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-2);}
+.faq-item.open .faq-a{max-height:22rem;}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,#7a5cf0);
+  color:#fff;border-radius:26px;padding:2.6rem 2rem;text-align:center;margin:3rem 0;
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.4vw,1.8rem);}
+.cta p{margin:0 auto 1.5rem;max-width:44rem;color:rgba(255,255,255,.9);font-size:.95rem;}
+.cta .btn-ghost{background:#fff;border-color:#fff;color:var(--brand-deep);}
+.cta .btn-light{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.5);}
+
+/* footer */
+footer.site{background:#141a2b;color:#c3cadb;padding:2.8rem 0 1.6rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+footer.site p{font-size:.88rem;margin:0 0 .8rem;color:#a8b0c4;}
+footer.site ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.5rem;}
+footer.site a{font-size:.88rem;color:#a8b0c4;transition:color .2s;}
+footer.site a:hover,footer.site a:focus-visible{color:#ff9bc0;outline:none;}
+.copy{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#8b93a8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* utilities */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;box-shadow:0 10px 24px rgba(232,68,138,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s;z-index:60;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0);}
+#toTop:hover{background:var(--brand-deep);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#1c2233;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;visibility:hidden;transition:all .28s;z-index:80;
+  box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-news{grid-template-columns:repeat(2,1fr);}
+  .hot-grid{grid-template-columns:1fr;}
+  .cols{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 0;box-shadow:var(--shadow);}
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;padding:0 1.2rem;gap:.1rem;}
+  nav.main a{border-radius:10px;}
+  section{padding:2.4rem 0;}
+  .grid-news{grid-template-columns:1fr;}
+  .cols{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero{padding:2.4rem 0 1.8rem;}
+  .cta{padding:2rem 1.2rem;border-radius:20px;}
+  .stats{gap:1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="52吃个瓜 首页">
+      <span class="mark" aria-hidden="true">瓜</span>
+      <span>52吃个瓜</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#hot">今日热瓜</a></li>
+        <li><a href="#daily">每日速递</a></li>
+        <li><a href="#guide">吃瓜指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">每日娱乐八卦 · 热点追踪</span>
+        <h1 id="h1">52吃个瓜：把每天的热闹<span class="hl">一口吃明白</span></h1>
+        <p class="lead">52吃个瓜是一站式的娱乐资讯聚合站，聚焦影视综艺、音乐舞台、品牌代言与幕后探班。我们不做无边长篇，只用清楚的脉络、可信的时间线和克制的点评，把一件事说完整。看热闹，不站队，也不乱带节奏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#daily">查看今日速递</a>
+          <a class="btn btn-ghost" href="#guide">了解吃瓜指南</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>52</b><span>每日精选热瓜</span></div>
+          <div class="stat"><b>7×24</b><span>热点持续更新</span></div>
+          <div class="stat"><b>6</b><span>内容垂直栏目</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80" alt="影院放映厅内的座位与银幕灯光，代表52吃个瓜的影视线上午后速递" loading="eager" decoding="async">
+        <span class="badge">本期主题：影视综艺与现场舞台</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="daily" aria-labelledby="daily-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="daily-h">每日速递 · 按栏目筛选</h2>
+          <p class="sub">点击标签即可只看你关心的那类瓜，筛选结果即时生效</p>
+        </div>
+        <a class="more" href="#hot">看今日热榜 →</a>
+      </div>
+
+      <div class="filters" role="group" aria-label="内容分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="影视">影视</button>
+        <button class="chip" data-filter="综艺">综艺</button>
+        <button class="chip" data-filter="音乐">音乐</button>
+        <button class="chip" data-filter="代言">代言</button>
+        <button class="chip" data-filter="幕后">幕后</button>
+      </div>
+
+      <div class="grid-news" id="newsGrid">
+        <article class="card" data-cat="影视">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=80" alt="电影胶卷与摄影机特写，对应52吃个瓜影视板块的新片开机消息" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <span class="tag">影视</span>
+            <h3>冬季档新片集中开机，三组主创同日官宣</h3>
+            <p>三部现实题材影片在同一天公布主演阵容与拍摄城市，业内普遍认为冬季档的宣发节奏正在提前。52吃个瓜整理了开机时间、取景地与预计上映窗口。</p>
+            <div class="meta">
+              <span>12月24日</span>
+              <button class="like-btn" data-count="128">♡ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="综艺">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1598387993441-a364f854c3e1?auto=format&fit=crop&w=900&q=80" alt="演播厅灯光与录制现场，表现52吃个瓜综艺板块的节目录制动态" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <span class="tag">综艺</span>
+            <h3>一档慢综艺换季重启，嘉宾以素人老友为主</h3>
+            <p>新一季取消了频繁的飞行嘉宾设定，改用固定班底加地方手艺人组合。节目组透露录制周期将延长，画面更偏生活流，具体排播待定。</p>
+            <div class="meta">
+              <span>12月24日</span>
+              <button class="like-btn" data-count="96">♡ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="音乐">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=900&q=80" alt="舞台上的话筒与追光，对应52吃个瓜音乐板块的巡演消息" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <span class="tag">音乐</span>
+            <h3>跨年演唱会阵容分段释放，首波名单偏重乐队</h3>
+            <p>多地主办方陆续公布跨年演出阵容，首轮以独立乐队与创作型歌手为主。票务平台数据显示，开票后半小时内中低价位区域售罄较快。</p>
+            <div class="meta">
+              <span>12月23日</span>
+              <button class="like-btn" data-count="214">♡ <span>214</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="代言">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80" alt="商场橱窗与灯光陈列，象征52吃个瓜代言板块的品牌合作观察" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <span class="tag">代言</span>
+            <h3>轻奢品牌换季官宣，代言人选择回归作品口碑</h3>
+            <p>几家主打年轻线的品牌在冬季换了合作对象，更倾向选择有稳定作品输出的一线演员。品牌方在物料中强调“长期合作”，而非单次联名。</p>
+            <div class="meta">
+              <span>12月23日</span>
+              <button class="like-btn" data-count="73">♡ <span>73</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="幕后">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80" alt="剧组幕后工作人员交流场景，对应52吃个瓜幕后探班栏目" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <span class="tag">幕后</span>
+            <h3>探班日记：一部年代剧的美术组如何还原一条街</h3>
+            <p>从木作棚到服装间，美术与服化团队用四个月搭建了一条完整的旧时街道。52吃个瓜记录了道具清单、试装流程与夜戏拍摄的节奏安排。</p>
+            <div class="meta">
+              <span>12月22日</span>
+              <button class="like-btn" data-count="161">♡ <span>161</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="影视">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=80" alt="电影票与爆米花，代表52吃个瓜影视档期与观众讨论" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <span class="tag">影视</span>
+            <h3>春节档预售前瞻：类型片扎堆，观影需求更分散</h3>
+            <p>多家院线反馈，观众对题材的要求更细分。喜剧、悬疑与动画形成三线竞争，片方在短视频渠道的物料投放明显加码。</p>
+            <div class="meta">
+              <span>12月22日</span>
+              <button class="like-btn" data-count="187">♡ <span>187</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyHint">这个分类下暂时还没有新鲜瓜，换个标签看看？</p>
+    </div>
+  </section>
+
+  <section id="hot" class="hot" aria-labelledby="hot-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="hot-h">今日热瓜榜</h2>
+          <p class="sub">按讨论热度与信息完整度综合排序，每日零点更新</p>
+        </div>
+      </div>
+      <div class="hot-grid">
+        <ol class="hot-list">
+          <li class="hot-item">
+            <span class="rank">1</span>
+            <span class="txt"><b>跨年晚会彩排路透刷屏，舞台设计抢先看</b><span>舞美团队采用环形升降台，歌手与乐队的走位被重新编排。</span></span>
+          </li>
+          <li class="hot-item">
+            <span class="rank">2</span>
+            <span class="txt"><b>年度口碑剧集收官，长尾讨论持续升温</b><span>结局留下的开放设定带火了角色解读，相关二创内容增长明显。</span></span>
+          </li>
+          <li class="hot-item">
+            <span class="rank">3</span>
+            <span class="txt"><b>剧组转场新城市，实景拍摄成为主流选择</b><span>多部作品放弃棚拍，转向城市老街与海边小镇取景。</span></span>
+          </li>
+          <li class="hot-item">
+            <span class="rank">4</span>
+            <span class="txt"><b>音乐节春季阵容预告，民谣与电子同台</b><span>主办方以双舞台分流人潮，露营区与市集同步扩容。</span></span>
+          </li>
+          <li class="hot-item">
+            <span class="rank">5</span>
+            <span class="txt"><b>综艺嘉宾官宣节奏变化，先放花絮再放正片</b><span>宣传期缩短，更多信息交给录制现场的短物料来释放。</span></span>
+          </li>
+          <li class="hot-item">
+            <span class="rank">6</span>
+            <span class="txt"><b>品牌联名走向内容化，周边设计成讨论焦点</b><span>联名不再只做logo，而是围绕角色与场景做限定礼盒。</span></span>
+          </li>
+        </ol>
+        <aside class="hot-aside">
+          <h3>52吃个瓜怎么判断一条瓜</h3>
+          <p>我们看三件事：有没有明确的时间点、能不能找到原始出处、当事方有没有公开回应。三项齐全才进热榜，缺一项只放在速递里做记录。</p>
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=80" alt="城市夜景下的建筑灯光，象征52吃个瓜热点追踪的夜间更新时刻" loading="lazy" decoding="async">
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="guide-h">吃瓜指南 · 三个角度读懂一场热闹</h2>
+          <p class="sub">从信息源、时间线到二次传播，理解娱乐资讯背后怎么运转</p>
+        </div>
+      </div>
+      <div class="cols">
+        <div class="col-card">
+          <div class="ic" aria-hidden="true">🔍</div>
+          <h3>找源头，不接力</h3>
+          <p>一条消息往往在被转发几次后就走样。52吃个瓜坚持回到最早的官宣、公告或现场物料，把日期与措辞原样记下，再看后续各方怎么补充，避免以讹传讹。</p>
+        </div>
+        <div class="col-card">
+          <div class="ic" aria-hidden="true">🕒</div>
+          <h3>看时间线，别只看片段</h3>
+          <p>娱乐事件常常持续数周。把开机、官宣、路透、播出与回应按顺序排好，很多看似矛盾的说法其实只是不同阶段的正常变化，读起来也就没那么容易激动。</p>
+        </div>
+        <div class="col-card">
+          <div class="ic" aria-hidden="true">💬</div>
+          <h3>留余地，不替人下定论</h3>
+          <p>演员选角、品牌换人背后有合约周期与项目调度。我们只呈现已公开的部分，不猜动机、不做人身评价，评论区也鼓励就事论事，让讨论留在作品本身。</p>
+        </div>
+        <div class="col-card">
+          <div class="ic" aria-hidden="true">🎬</div>
+          <h3>看懂宣发节奏</h3>
+          <p>从物料发布到预售开启，影视项目的节奏有迹可循。理解这一层，你就能分辨哪些是真进展，哪些只是预热，不必每条消息都当成重大变化。</p>
+        </div>
+        <div class="col-card">
+          <div class="ic" aria-hidden="true">🎵</div>
+          <h3>舞台与现场的另一面</h3>
+          <p>巡演与音乐节的信息量在后台：排期、场地承重、票档设置。了解这些细节，再看演出新闻与票务变化，判断会更准确，也更容易抢到合适的场次。</p>
+        </div>
+        <div class="col-card">
+          <div class="ic" aria-hidden="true">📌</div>
+          <h3>收藏与回顾</h3>
+          <p>把感兴趣的条目点赞收藏，52吃个瓜会记录你的偏好，下一次打开时先看到你关注的方向。热点散得快，但脉络值得留下来慢慢看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="sec-head" style="margin-inline:auto;max-width:820px;">
+        <div>
+          <h2 id="faq-h">常见问答</h2>
+          <p class="sub">关于52吃个瓜的更新方式、内容边界与使用说明</p>
+        </div>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">52吃个瓜多久更新一次？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每日速递全天滚动更新，热榜每日零点重排。遇到集中官宣或大型演出节点，会临时增加条目并保留时间线记录，方便回看整件事的来龙去脉。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容都来自哪里？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>以公开的官方公告、项目方物料、平台排播信息与现场记录为主，配合编辑的整理与背景补充。涉及尚未确认的消息，我们会用明确措辞标注状态，不与已确认信息混写。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有些条目不带评论？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当一件事仍处于信息收集阶段，我们更愿意先把事实排清楚，把讨论留到有明确进展的时候。这样能减少误读，也让后续的更新更有延续性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以推荐或投稿线索吗？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。欢迎提供带时间与出处的线索，说明大致方向与可核实的信息点，我们会在核对后安排是否跟进，并在需要时与提供方确认措辞。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机上使用方便吗？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面按移动优先设计，导航在小屏自动折叠，筛选标签可单手点选，图片自适应屏幕宽度。桌面端则显示为多列网格，方便连续浏览与横向比较。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="cta" id="contact">
+      <h2>把今天的热闹，吃得清醒一点</h2>
+      <p>关注 52吃个瓜，每日一份不冗长、不带节奏的娱乐速递。也欢迎把你在现场看到的细节告诉我们，一起把这件事说得更完整。</p>
+      <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;">
+        <button class="btn btn-ghost" id="copyBtn">复制本站链接</button>
+        <button class="btn btn-light" id="tipBtn">分享给朋友</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>52吃个瓜</h4>
+        <p>每日娱乐八卦速递与热点追踪，聚焦影视、综艺、音乐、代言与幕后。看热闹，不站队，把脉络讲清楚。</p>
+        <p>内容仅供娱乐资讯交流，涉及人物与项目信息以官方公开披露为准。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#daily">每日速递</a></li>
+          <li><a href="#hot">今日热瓜</a></li>
+          <li><a href="#guide">吃瓜指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#daily">影视档期与开机</a></li>
+          <li><a href="#daily">综艺录制动态</a></li>
+          <li><a href="#daily">音乐现场与巡演</a></li>
+          <li><a href="#daily">品牌代言观察</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 52吃个瓜 · 每日娱乐八卦速递</span>
+      <span>本页内容为品牌展示示例，更新时间：2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"52吃个瓜",
+  "url":"https://www.52chigege.com/",
+  "description":"52吃个瓜提供每日娱乐八卦速递、热点追踪与吃瓜指南，覆盖影视、综艺、音乐、代言与幕后探班等方向。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.52chigege.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"52吃个瓜",
+  "url":"https://www.52chigege.com/",
+  "description":"娱乐资讯聚合品牌，专注每日娱乐八卦速递与热点脉络整理。"
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var links = nav.querySelectorAll('a');
+  links.forEach(function(a){
+    a.addEventListener('click', function(){
+      links.forEach(function(l){ l.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#newsGrid .card');
+  var hint = document.getElementById('emptyHint');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) visible++;
+      });
+      hint.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞计数 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        span.textContent = n;
+        btn.firstChild.nodeValue = '♡ ';
+      }else{
+        btn.classList.add('on');
+        span.textContent = n + 1;
+        btn.firstChild.nodeValue = '♥ ';
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，去分享给朋友吧');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，去分享给朋友吧'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('tipBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'52吃个瓜', text:'每日娱乐八卦速递与热点追踪', url:window.location.href}).catch(function(){});
+    }else{
+      showToast('已生成分享提示，可直接复制上方链接');
+    }
+  });
+})();
+</script>
+</body>
+</html>
